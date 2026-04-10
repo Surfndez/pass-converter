@@ -4,13 +4,13 @@
     "adm-zip": "^0.5.10",
     "airlines-iata-codes": "^1.0.1",
     "apn": "^1.6.2",
-    "axios": "^1.6.7",
+    "axios": "^1.15.0",
     "chrono-node": "^2.6.4",
-    "express": "^4.18.2",
+    "express": "^4.22.0",
     "express-fileupload": "^1.4.0",
     "google-auth-library": "^9.0.0",
     "jsonwebtoken": "^9.0.1",
-    "nanoid": "^3.3.6",
+    "nanoid": "^3.3.8",
     "node-cache": "^5.1.2",
     "node-fetch": "^3.3.2",
     "open": "^8.4.2",
@@ -18,7 +18,7 @@
     "strip-comments": "^2.0.1",
     "strip-json-trailing-commas": "^1.1.0",
     "tinycolor2": "^1.6.0",
-    "typeorm": "^0.3.17"
+    "typeorm": "^0.3.26"
   },
   "scripts": {
     "test": "jest"
